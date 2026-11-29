@@ -1,0 +1,227 @@
+/* ==========================================
+   COLOR PALETTE & CSS VARIABLES (Rubric Item 1)
+   ========================================== */
+:root {
+    --primary: #2563eb;          /* Vibrant Professional Blue */
+    --primary-dark: #1d4ed8;     /* Hover state blue */
+    --bg-main: #f8fafc;          /* Soft clean page background */
+    --card-bg: #ffffff;          /* Card container background */
+    --text-main: #1e293b;        /* Dark slate for readable body text */
+    --text-muted: #64748b;       /* Muted gray for subtitles */
+    --border-color: #e2e8f0;     /* Light clean borders */
+    --table-alt: #f1f5f9;        /* Alternating row background */
+}
+
+/* ==========================================
+   TYPOGRAPHY & GLOBAL STYLES (Rubric Item 2)
+   ========================================== */
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--text-main);
+    background-color: var(--bg-main);
+    line-height: 1.6;
+    margin: 0;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+main {
+    width: 100%;
+    max-width: 700px;
+}
+
+h1, h2, summary {
+    font-family: 'Outfit', sans-serif;
+    color: var(--text-main);
+}
+
+/* ==========================================
+   BOX MODEL & SECTION SEPARATION (Rubric Item 4)
+   ========================================== */
+header, 
+.instructions-box, 
+.add-expense-section, 
+.expenses-list-section, 
+.multimedia-section {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+}
+
+/* Header UI Design */
+.header-content {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.logo-img {
+    border-radius: 8px;
+}
+
+header h1 {
+    font-size: 1.75rem;
+    margin: 0 0 4px 0;
+}
+
+header p {
+    color: var(--text-muted);
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+/* Collapsible Instructions Component */
+.instructions-box {
+    cursor: pointer;
+    background-color: #eff6ff;
+    border-color: #bfdbfe;
+}
+
+.instructions-box summary {
+    font-weight: 600;
+    color: var(--primary);
+}
+
+.instructions-box p {
+    margin: 12px 0 0 0;
+    color: #334155;
+    font-size: 0.95rem;
+}
+
+/* ==========================================
+   FORM STYLING (Rubric Item 3)
+   ========================================== */
+.add-expense-section h2 {
+    font-size: 1.25rem;
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+.input-group {
+    margin-bottom: 16px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 500;
+    font-size: 0.875rem;
+}
+
+/* Direct child and input styling */
+.add-expense-section > form > .input-group > input,
+.add-expense-section > form > .input-group > select {
+    width: 100%;
+    padding: 10px 12px;
+    box-sizing: border-box;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.95rem;
+    background-color: #fff;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus, select:focus {
+    border-color: var(--primary);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* Button UI */
+.add-expense-section button {
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    margin-top: 8px;
+}
+
+.add-expense-section button:hover {
+    background-color: var(--primary-dark);
+}
+
+/* ==========================================
+   TABLE STYLING (Rubric Item 3)
+   ========================================== */
+.expenses-list-section h2 {
+    font-size: 1.25rem;
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 0.95rem;
+}
+
+th, td {
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+th {
+    background-color: var(--primary);
+    color: white;
+    font-weight: 600;
+}
+
+th:first-child {
+    border-top-left-radius: 6px;
+}
+
+th:last-child {
+    border-top-right-radius: 6px;
+}
+
+/* Alternating row colors (Zebra striping) */
+tr:nth-child(even) {
+    background-color: var(--table-alt);
+}
+
+/* Row Hover effect */
+.expenses-list-section tr:hover {
+    background-color: #e2e8f0;
+}
+
+/* ==========================================
+   MULTIMEDIA SECTION STYLING
+   ========================================== */
+.multimedia-section h2 {
+    font-size: 1.25rem;
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+.video-wrapper {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+    height: 0;
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+}

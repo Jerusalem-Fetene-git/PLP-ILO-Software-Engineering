@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Budget & Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header section with Multimedia (Logo Image) -->
+    <header>
+        <div class="header-content">
+            <!-- Part 3: Logo Image -->
+            <img src="https://via.placeholder.com/50" alt="Budget Tracker Logo" width="50" class="logo-img">
+            <div>
+                <h1>My Budget Tracker</h1>
+                <p>Track your income and expenses in one place.</p>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Part 4: Interactive Element (Collapsible Instructions) -->
+        <details class="instructions-box">
+            <summary>How to use this tracker</summary>
+            <p>Use the form below to input your expense name, amount, category, and date. Click "Add Expense" to log it. Your entries will populate in the expense table below.</p>
+        </details>
+
+        <!-- Part 2: Upgraded Add Expense Form -->
+        <section class="add-expense-section">
+            <h2>Add Expense</h2>
+            <form>
+                <div class="input-group">
+                    <label for="expense-name">Expense Name:</label>
+                    <input type="text" id="expense-name" placeholder="e.g., Groceries">
+                </div>
+                
+                <div class="input-group">
+                    <label for="expense-amount">Amount ($):</label>
+                    <input type="number" id="expense-amount" placeholder="e.g., 50.00">
+                </div>
+                
+                <div class="input-group">
+                    <label for="expense-category">Category:</label>
+                    <!-- Upgraded to a <select> dropdown with at least 5 options -->
+                    <select id="expense-category">
+                        <option value="food">Food</option>
+                        <option value="transport">Transport</option>
+                        <option value="rent">Rent</option>
+                        <option value="entertainment">Entertainment</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="expense-date">Date:</label>
+                    <input type="date" id="expense-date">
+                </div>
+
+                <!-- Button with correct type -->
+                <button type="button">Add Expense</button>
+            </form>
+        </section>
+
+        <!-- Part 1: The Expense Table -->
+        <section class="expenses-list-section">
+            <h2>Your Expenses</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Amount</th>
+                        <th>Category</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Groceries</td>
+                        <td>$45.50</td>
+                        <td>Food</td>
+                        <td>2026-06-01</td>
+                    </tr>
+                    <tr>
+                        <td>Bus Ticket</td>
+                        <td>$3.00</td>
+                        <td>Transport</td>
+                        <td>2026-06-02</td>
+                    </tr>
+                    <tr>
+                        <td>Apartment Rent</td>
+                        <td>$800.00</td>
+                        <td>Rent</td>
+                        <td>2026-06-03</td>
+                    </tr>
+                    <tr>
+                        <td>Movie Night</td>
+                        <td>$25.00</td>
+                        <td>Entertainment</td>
+                        <td>2026-06-04</td>
+                    </tr>
+                    <tr>
+                        <td>Coffee</td>
+                        <td>$4.50</td>
+                        <td>Food</td>
+                        <td>2026-06-05</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Part 3: Embedded YouTube Video Multimedia Section -->
+        <section class="multimedia-section">
+            <h2>Budgeting Tips</h2>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Budgeting Tip Video" frameborder="0" allowfullscreen></iframe>
+        </section>
+    </main>
+
+</body>
+</html>

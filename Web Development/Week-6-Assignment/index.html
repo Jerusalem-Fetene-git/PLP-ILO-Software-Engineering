@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpendWise - Interactive Budget Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>SpendWise</h1>
+        <p class="subtitle">Track your budget and expenses interactively</p>
+
+        <!-- Budget Input Section -->
+        <div class="input-section">
+            <label for="budget-input">Total Budget ($):</label>
+            <input type="number" id="budget-input" placeholder="e.g. 5000">
+            <button id="set-budget-btn">Set Budget</button>
+        </div>
+
+        <!-- Expense Form Section -->
+        <form id="expense-form">
+            <h3>Add Expense</h3>
+            <input type="text" id="expense-name" placeholder="Expense name (e.g., Rent)" required>
+            <input type="number" id="expense-amount" placeholder="Amount ($)" required>
+            <button type="submit">Add Expense</button>
+        </form>
+
+        <!-- Dashboard Display Section -->
+        <div class="dashboard">
+            <div class="card">
+                <h3>Total Budget</h3>
+                <p id="display-budget">$0</p>
+            </div>
+            <div class="card">
+                <h3>Total Expenses</h3>
+                <p id="display-expenses">$0</p>
+            </div>
+            <div class="card">
+                <h3>Balance</h3>
+                <p id="display-balance">$0</p>
+            </div>
+        </div>
+
+        <!-- Expense List Container -->
+        <div class="expense-list-container">
+            <h3>Expense Records</h3>
+            <ul id="expense-list">
+                <!-- Dynamic list items will be injected here via loops and DOM -->
+            </ul>
+        </div>
+
+        <!-- Conditional Feedback Message -->
+        <div id="feedback-message" class="feedback"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

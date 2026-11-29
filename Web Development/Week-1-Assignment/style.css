@@ -1,0 +1,81 @@
+/* Global Reset & Base Styles */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+/* Element Selector: Styling the main heading area */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+    background-color:lightblue;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+header h1 {
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #7f8c8d;
+    font-size: 1.1rem;
+}
+
+/* Class Selector: Styling the "Add Expense" section */
+.add-expense-section {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.add-expense-section h2 {
+    color: #2980b9;
+    margin-top: 0;
+}
+
+/* Styling input fields inside the Add Expense section */
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Class Selector: Styling the "Your Expenses" placeholder section */
+.expenses-list-section {
+    background-color: #eaf2f8;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 5px solid #2980b9;
+}
+
+.expenses-list-section h2 {
+    color: #34495e;
+    margin-top: 0;
+}
+
+.expenses-list-section p {
+    font-style: italic;
+    color: #555;
+}

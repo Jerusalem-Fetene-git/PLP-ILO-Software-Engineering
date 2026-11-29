@@ -1,0 +1,175 @@
+/* Global Reset & Base Styles */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+header {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+header h1 {
+    color: #2c3e50;
+    margin: 0 0 5px 0;
+}
+
+header p {
+    color: #7f8c8d;
+    margin: 0;
+}
+
+/* Collapsible Instructions Component */
+.instructions-box {
+    background-color: #fff;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    cursor: pointer;
+}
+
+.instructions-box summary {
+    font-weight: bold;
+    color: #2980b9;
+}
+
+/* Add Expense Form Styles */
+.add-expense-section {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.add-expense-section h2 {
+    color: #2980b9;
+    margin-top: 0;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+/* ==========================================
+   ADVANCED CSS SELECTORS DEMONSTRATION 
+   ========================================== */
+
+/* 1. Direct Child Selector: Targets inputs/selects directly inside .add-expense-section form */
+.add-expense-section > form > .input-group > input,
+.add-expense-section > form > .input-group > select {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* 2. Focus State: Highlights inputs/selects when focused */
+input:focus, select:focus {
+    border-color: #2980b9;
+    outline: none;
+    box-shadow: 0 0 5px rgba(41, 128, 185, 0.3);
+}
+
+/* 3. Negation Pseudo-class: Targets inputs/elements that are NOT a specific type (e.g., button or specific attributes) */
+input:not([type="date"]) {
+    background-color: #fff;
+}
+
+/* Button Styling & Pointer Cursor */
+.add-expense-section button {
+    background-color: #2980b9;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer; /* Hand cursor on hover required by assignment */
+    transition: background-color 0.2s;
+}
+
+.add-expense-section button:hover {
+    background-color: #1f618d;
+}
+
+/* Table Design & Styling */
+.expenses-list-section {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.expenses-list-section h2 {
+    color: #34495e;
+    margin-top: 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse; /* Merges table cell borders */
+    margin-top: 10px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #2980b9; /* Colored header row */
+    color: white;
+}
+
+/* 4. Position Pseudo-class: Alternating row background colors */
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* 5. Descendant Selector & Hover State: Subtle row highlighting on hover */
+.expenses-list-section tr:hover {
+    background-color: #f1f8fd;
+}
+
+/* YouTube Video Section Layout */
+.multimedia-section {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+.multimedia-section h2 {
+    color: #2c3e50;
+    margin-top: 0;
+}
+
+.multimedia-section iframe {
+    max-width: 100%;
+    border-radius: 4px;
+}

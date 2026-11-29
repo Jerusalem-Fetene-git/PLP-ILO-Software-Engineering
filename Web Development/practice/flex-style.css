@@ -1,0 +1,10 @@
+.eats-container{
+    display: flex;
+    gap: 10px;
+}
+
+.eats-item{
+    padding: 10px;
+    color: #CCA818;
+    background-color: #F0F6EE;
+}
